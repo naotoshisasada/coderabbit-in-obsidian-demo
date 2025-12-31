@@ -1,0 +1,35 @@
+# Obsidian Vault設定
+obsidian:
+  vault_path: "./Assets"
+  issues_folder: "issues"
+  pull_requests_folder: "pull_requests"
+  reviewers_folder: "reviewers"
+
+# GitHub データ取得設定
+github:
+  # 取得するissueのフィルタ (all, open, closed)
+  issue_state: "all"
+  
+  # 取得するPRのフィルタ (all, open, closed)
+  pr_state: "all"
+  
+  # 取得する最大件数 (nullで全件取得)
+  max_issues: null
+  max_prs: null
+  
+  # 取得する期間 (日数、nullで全期間)
+  # 例: 30 (過去30日間のみ取得)
+  days_back: null
+
+# マークダウン生成設定
+markdown:
+  # フロントマターに含める情報
+  include_tags: true
+  include_status: true
+  include_dates: true
+  
+  # GitHubへのリンクを含める
+  include_github_links: true
+  
+  # コードブロックのシンタックスハイライト
+  code_syntax_highlight: true

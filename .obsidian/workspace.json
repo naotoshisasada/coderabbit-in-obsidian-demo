@@ -1,0 +1,269 @@
+{
+  "main": {
+    "id": "c485e2ae63ec0ec5",
+    "type": "split",
+    "children": [
+      {
+        "id": "a056c5d6efda56e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fda1ac4bc103bd24",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "juggl_view",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-ghost",
+              "title": "juggl_view"
+            }
+          },
+          {
+            "id": "5a140c45a856abbb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "coderabbit.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "coderabbit"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "75600ae4cc947162",
+    "type": "split",
+    "children": [
+      {
+        "id": "da9e079b91675171",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "395d2c8b2a012963",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "63112273b39bcde8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "codera",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "87a237c9dc87ac38",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b5075d8cd0c19e8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "965ccb7c12441fe2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7239ead2dff721e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "coderabbit.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for coderabbit"
+            }
+          },
+          {
+            "id": "fa070c1407f5164f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Node_a.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Node_a"
+            }
+          },
+          {
+            "id": "f90b2455aae2cf4f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "79823c7d91dff3c1",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8081071c72ce0e8e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Node_a.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Node_a"
+            }
+          },
+          {
+            "id": "f13842a924e3987b",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_nodes",
+              "state": {},
+              "icon": "ag-node-list",
+              "title": "Juggl nodes"
+            }
+          },
+          {
+            "id": "3c6271c13c737541",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_style",
+              "state": {},
+              "icon": "ag-style",
+              "title": "Juggl style"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "juggl:Juggl global graph": false
+    }
+  },
+  "active": "5a140c45a856abbb",
+  "lastOpenFiles": [
+    "Assets/pull_requests/pr_99.md",
+    "Assets/pull_requests/pr_98.md",
+    "Assets/pull_requests/pr_97.md",
+    "Assets/pull_requests/pr_96.md",
+    "Assets/pull_requests/pr_94.md",
+    "Assets/pull_requests/pr_93.md",
+    "Assets/pull_requests/pr_92.md",
+    "Assets/pull_requests/pr_9.md",
+    "Assets/pull_requests/pr_89.md",
+    "Assets/pull_requests/pr_88.md",
+    "Assets/pull_requests/pr_87.md",
+    "Assets/pull_requests/pr_86.md",
+    "Assets/pull_requests/pr_85.md",
+    "Assets/pull_requests/pr_84.md",
+    "Assets/pull_requests/pr_83.md",
+    "Assets/pull_requests/pr_82.md",
+    "Assets/pull_requests/pr_81.md",
+    "Assets/pull_requests/pr_8.md",
+    "Assets/pull_requests/pr_79.md",
+    "Assets/pull_requests/pr_75.md",
+    "Assets/pull_requests/pr_71.md",
+    "Assets/pull_requests/pr_69.md",
+    "Assets/pull_requests/pr_68.md",
+    "Assets/pull_requests/pr_67.md",
+    "Assets/pull_requests/pr_63.md",
+    "Assets/pull_requests/pr_61.md",
+    "Untitled.base",
+    "Assets/images/screny.png",
+    "Assets/images/coderabbit.png",
+    "Assets/images/JunzoKamahara.png",
+    "Assets/reviewers",
+    "coderabbit.png",
+    "src/Assets/issues",
+    "src/Assets/reviewers",
+    "src/Assets/pull_requests",
+    "src/Assets",
+    "src/obsidian_vault/reviewers",
+    "src/obsidian_vault/pull_requests",
+    "src/obsidian_vault/issues",
+    "Assets/images/Tomodo1773.png",
+    "Assets/images/harjotgill.png",
+    "Assets/images/shilik.png",
+    "Assets/images/ka-y9.png",
+    "Assets/images/mitayuki3.png",
+    "Assets/images/RimgO.png",
+    "Assets/images"
+  ]
+}
